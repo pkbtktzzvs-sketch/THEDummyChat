@@ -1,0 +1,6 @@
+{
+  "name": "Compose Chat Studio",
+  "description": "Complete Material 3 Kotlin Jetpack Compose chat application with interactive Android simulator and code viewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
